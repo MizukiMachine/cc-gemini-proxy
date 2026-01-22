@@ -13,11 +13,13 @@
 export { sendMessage } from './message-handler.js';
 export { sendMessageStream } from './streaming-handler.js';
 export { listModels, fetchAvailableModels, getModelQuotas, getSubscriptionTier } from './model-api.js';
+export { countTokens, estimateTokensSimple } from './token-counter.js';
 
 // Default export for backwards compatibility
 import { sendMessage } from './message-handler.js';
 import { sendMessageStream } from './streaming-handler.js';
 import { listModels, fetchAvailableModels, getModelQuotas, getSubscriptionTier } from './model-api.js';
+import { countTokens, estimateTokensSimple } from './token-counter.js';
 
 export default {
     sendMessage,
@@ -25,5 +27,7 @@ export default {
     listModels,
     fetchAvailableModels,
     getModelQuotas,
-    getSubscriptionTier
+    getSubscriptionTier,
+    countTokens,
+    estimateTokensSimple
 };
